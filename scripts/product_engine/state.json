@@ -3430,6 +3430,56 @@
       "ts": "2026-11-27T23:05:14.595790+00:00",
       "product_name": "Eyebright Euphrasia",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:57:04.623486+00:00",
+      "product_name": "Ceramide",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:57:14.417852+00:00",
+      "product_name": "Sinensetin Citrus",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:57:23.534781+00:00",
+      "product_name": "Naringin Grapefruit",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:57:32.555418+00:00",
+      "product_name": "Strontium Citrate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:57:41.414233+00:00",
+      "product_name": "Honokiol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:57:51.443943+00:00",
+      "product_name": "Calcium D-Glucarate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:58:00.448735+00:00",
+      "product_name": "Pterostilbene",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:58:09.646719+00:00",
+      "product_name": "Pantethine Active B5",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:58:19.156091+00:00",
+      "product_name": "Carnosine L",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-11-28T21:58:28.328108+00:00",
+      "product_name": "Fadogia Agrestis",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
