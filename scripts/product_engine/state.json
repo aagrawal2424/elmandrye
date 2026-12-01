@@ -3530,6 +3530,11 @@
       "ts": "2026-11-29T21:59:53.921651+00:00",
       "product_name": "Iodine Nascent",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-01T05:18:02.549471+00:00",
+      "product_name": "Ceramide",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
