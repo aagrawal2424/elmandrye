@@ -3535,6 +3535,11 @@
       "ts": "2026-12-01T05:18:02.549471+00:00",
       "product_name": "Ceramide",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-02T12:45:59.710729+00:00",
+      "product_name": "Ceramide",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
