@@ -3540,6 +3540,51 @@
       "ts": "2026-12-02T12:45:59.710729+00:00",
       "product_name": "Ceramide",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:57:44.178262+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:57:53.156066+00:00",
+      "product_name": "Mitigate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:58:01.411879+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:58:11.373559+00:00",
+      "product_name": "Porcine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:58:20.545504+00:00",
+      "product_name": "Eleutheroside E",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:58:30.031321+00:00",
+      "product_name": "Mulberry 1-Deoxynojirimycin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:58:40.121141+00:00",
+      "product_name": "Lion's Mane Erinacines",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:58:49.593412+00:00",
+      "product_name": "Carnosine L",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-03T16:59:00.399949+00:00",
+      "product_name": "Apigenin",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
