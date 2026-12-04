@@ -3585,6 +3585,56 @@
       "ts": "2026-12-03T16:59:00.399949+00:00",
       "product_name": "Apigenin",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:14:49.757130+00:00",
+      "product_name": "Eleutheroside E",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:14:59.253179+00:00",
+      "product_name": "Molybdenum Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:15:08.644946+00:00",
+      "product_name": "Cinnamon Hydroxychalcone",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:15:17.433585+00:00",
+      "product_name": "Lipoic Acid R-Form",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:15:26.884229+00:00",
+      "product_name": "Boswellia AKBA",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:15:35.813707+00:00",
+      "product_name": "Camu Camu Vitamin C",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:15:45.334168+00:00",
+      "product_name": "Brown Seaweed Alginate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:15:54.722498+00:00",
+      "product_name": "Quercetin Phytosome",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:16:03.837944+00:00",
+      "product_name": "Boron Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-04T22:16:12.925899+00:00",
+      "product_name": "Amla Indian Gooseberry",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
