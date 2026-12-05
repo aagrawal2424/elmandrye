@@ -3635,6 +3635,56 @@
       "ts": "2026-12-04T22:16:12.925899+00:00",
       "product_name": "Amla Indian Gooseberry",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:04:41.848380+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:04:51.141148+00:00",
+      "product_name": "Mitigate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:04:59.686876+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:05:08.521454+00:00",
+      "product_name": "Ribose Adenosine ATP",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:05:17.370882+00:00",
+      "product_name": "Eyebright Euphrasia",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:05:26.413444+00:00",
+      "product_name": "Bergamot Polyphenols",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:05:35.205329+00:00",
+      "product_name": "Agmatine Sulfate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:05:44.981350+00:00",
+      "product_name": "Boswellia AKBA",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:05:53.891746+00:00",
+      "product_name": "Centella Asiatica Triterpenes",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-05T22:06:02.283806+00:00",
+      "product_name": "Naringin Grapefruit",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
