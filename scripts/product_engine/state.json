@@ -3685,6 +3685,56 @@
       "ts": "2026-12-05T22:06:02.283806+00:00",
       "product_name": "Naringin Grapefruit",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:09:34.968569+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:09:43.816514+00:00",
+      "product_name": "Mitigate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:09:52.192546+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:10:02.481977+00:00",
+      "product_name": "Eleutheroside E",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:10:11.458543+00:00",
+      "product_name": "D-Chiro Inositol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:10:22.191850+00:00",
+      "product_name": "Tocotrienol Annatto",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:10:31.345325+00:00",
+      "product_name": "Eyebright Euphrasia",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:10:40.452022+00:00",
+      "product_name": "Sulforaphane Glucoraphanin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:10:49.349610+00:00",
+      "product_name": "Centella Asiatica Triterpenes",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-06T22:10:58.497827+00:00",
+      "product_name": "Bladderwrack Fucoxanthin",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
