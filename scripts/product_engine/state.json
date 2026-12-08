@@ -3735,6 +3735,56 @@
       "ts": "2026-12-06T22:10:58.497827+00:00",
       "product_name": "Bladderwrack Fucoxanthin",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:53:28.295900+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:53:38.217335+00:00",
+      "product_name": "Modulate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:53:46.376755+00:00",
+      "product_name": "Mitigate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:53:54.593993+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:54:04.135419+00:00",
+      "product_name": "Lion's Mane Erinacines",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:54:13.594882+00:00",
+      "product_name": "Eyebright Euphrasia",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:54:22.172215+00:00",
+      "product_name": "Boneset Eupatorium",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:54:31.202742+00:00",
+      "product_name": "Calcium D-Glucarate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:54:40.161026+00:00",
+      "product_name": "Lithium Orotate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-08T03:54:49.026353+00:00",
+      "product_name": "Bladderwrack Fucoxanthin",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
