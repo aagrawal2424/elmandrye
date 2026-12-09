@@ -3785,6 +3785,56 @@
       "ts": "2026-12-08T03:54:49.026353+00:00",
       "product_name": "Bladderwrack Fucoxanthin",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:03:46.270365+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:03:54.984829+00:00",
+      "product_name": "Modulate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:04:03.185016+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:04:12.952472+00:00",
+      "product_name": "Lion's Mane Erinacines",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:04:23.084121+00:00",
+      "product_name": "Sinensetin Citrus",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:04:32.419904+00:00",
+      "product_name": "Sulforaphane Glucoraphanin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:04:41.726073+00:00",
+      "product_name": "Lavender Silexan",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:04:51.186646+00:00",
+      "product_name": "Luteolin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:05:00.008168+00:00",
+      "product_name": "Saffron Crocin Crocetin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-09T01:05:08.765778+00:00",
+      "product_name": "Hydroxytyrosol",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
