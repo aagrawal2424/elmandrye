@@ -3835,6 +3835,56 @@
       "ts": "2026-12-09T01:05:08.765778+00:00",
       "product_name": "Hydroxytyrosol",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:20:52.529096+00:00",
+      "product_name": "Lion's Mane Erinacines",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:21:03.266958+00:00",
+      "product_name": "Lipoic Acid R-Form",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:21:12.568841+00:00",
+      "product_name": "Meso-Zeaxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:21:22.540840+00:00",
+      "product_name": "Centella Asiatica Triterpenes",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:21:31.808915+00:00",
+      "product_name": "Agmatine Sulfate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:21:42.349102+00:00",
+      "product_name": "D-Chiro Inositol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:21:51.402119+00:00",
+      "product_name": "Sulforaphane Glucoraphanin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:22:00.354765+00:00",
+      "product_name": "L-Histidine Pure",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:22:08.914904+00:00",
+      "product_name": "Honokiol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-10T05:22:17.700340+00:00",
+      "product_name": "Riboflavin R5P",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
