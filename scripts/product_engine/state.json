@@ -3885,6 +3885,56 @@
       "ts": "2026-12-10T05:22:17.700340+00:00",
       "product_name": "Riboflavin R5P",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:22:52.621330+00:00",
+      "product_name": "Sinensetin Citrus",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:23:02.337292+00:00",
+      "product_name": "Eleutheroside E",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:23:12.754961+00:00",
+      "product_name": "Bergamot Polyphenols",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:23:22.423546+00:00",
+      "product_name": "Pterostilbene",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:23:31.701773+00:00",
+      "product_name": "Cinnamon Hydroxychalcone",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:23:41.304913+00:00",
+      "product_name": "NADH Stabilized",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:23:51.096003+00:00",
+      "product_name": "Molybdenum Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:24:00.825983+00:00",
+      "product_name": "Eyebright Euphrasia",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:24:09.514500+00:00",
+      "product_name": "Carnosine L",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-11T07:24:18.221611+00:00",
+      "product_name": "Lithium Orotate",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
