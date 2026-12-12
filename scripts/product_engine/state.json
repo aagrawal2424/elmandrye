@@ -3935,6 +3935,56 @@
       "ts": "2026-12-11T07:24:18.221611+00:00",
       "product_name": "Lithium Orotate",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:18:50.068538+00:00",
+      "product_name": "Calcium D-Glucarate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:19:00.506500+00:00",
+      "product_name": "NADH Stabilized",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:19:10.185173+00:00",
+      "product_name": "Centella Asiatica Triterpenes",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:19:18.981757+00:00",
+      "product_name": "Eyebright Euphrasia",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:19:28.339980+00:00",
+      "product_name": "Sulforaphane Glucoraphanin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:19:37.463939+00:00",
+      "product_name": "Cinnamon Hydroxychalcone",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:19:46.371952+00:00",
+      "product_name": "Boneset Eupatorium",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:19:56.587036+00:00",
+      "product_name": "Mastic Gum Chios",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:20:06.235821+00:00",
+      "product_name": "Meso-Zeaxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-12T07:20:14.946830+00:00",
+      "product_name": "Ribose Adenosine ATP",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
