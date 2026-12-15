@@ -4085,6 +4085,56 @@
       "ts": "2026-12-14T05:23:51.780390+00:00",
       "product_name": "Bladderwrack Fucoxanthin",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:45:44.139980+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:45:51.475132+00:00",
+      "product_name": "Medicine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:45:59.642783+00:00",
+      "product_name": "Modulate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:46:07.852387+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:46:17.389751+00:00",
+      "product_name": "Pantethine Active B5",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:46:26.146592+00:00",
+      "product_name": "Boneset Eupatorium",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:46:36.110474+00:00",
+      "product_name": "D-Chiro Inositol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:46:45.900668+00:00",
+      "product_name": "Centella Asiatica Triterpenes",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:46:54.727039+00:00",
+      "product_name": "Tocotrienol Annatto",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-15T11:47:03.857873+00:00",
+      "product_name": "Meso-Zeaxanthin",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
