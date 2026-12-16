@@ -4135,6 +4135,56 @@
       "ts": "2026-12-15T11:47:03.857873+00:00",
       "product_name": "Meso-Zeaxanthin",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:13:59.724252+00:00",
+      "product_name": "Luteolin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:14:09.081521+00:00",
+      "product_name": "Tocotrienol Annatto",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:14:18.546624+00:00",
+      "product_name": "Molybdenum Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:14:27.844264+00:00",
+      "product_name": "Lipoic Acid R-Form",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:14:38.080642+00:00",
+      "product_name": "Sulforaphane Glucoraphanin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:14:47.002866+00:00",
+      "product_name": "Black Seed Thymoquinone",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:14:57.077966+00:00",
+      "product_name": "PEA Palmitoylethanolamide",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:15:07.326433+00:00",
+      "product_name": "Bergamot Polyphenols",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:15:16.136779+00:00",
+      "product_name": "Schisandra Lignans",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-16T07:15:25.183319+00:00",
+      "product_name": "Pumpkin Seed Cucurbitin",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
