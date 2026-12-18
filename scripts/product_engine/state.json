@@ -4235,6 +4235,56 @@
       "ts": "2026-12-17T19:29:24.579082+00:00",
       "product_name": "L-Histidine Pure",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:21:48.825329+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:21:56.671831+00:00",
+      "product_name": "Medicine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:22:10.874151+00:00",
+      "product_name": "Doxorubicin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:22:22.587141+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:22:31.483402+00:00",
+      "product_name": "Sulbutiamine Lipophilic",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:22:39.533998+00:00",
+      "product_name": "Agmatine Sulfate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:22:48.996848+00:00",
+      "product_name": "Bitter Melon Charantin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:22:59.529245+00:00",
+      "product_name": "He Shou Wu Stilbene",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:23:08.989041+00:00",
+      "product_name": "Molybdenum Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-18T19:23:19.094339+00:00",
+      "product_name": "Hawthorn Vitexin",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
