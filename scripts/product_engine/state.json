@@ -4285,6 +4285,56 @@
       "ts": "2026-12-18T19:23:19.094339+00:00",
       "product_name": "Hawthorn Vitexin",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:58:00.556897+00:00",
+      "product_name": "Eleutheroside E",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:58:12.090685+00:00",
+      "product_name": "L-Histidine Pure",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:58:22.322792+00:00",
+      "product_name": "Mastic Gum Chios",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:58:32.001240+00:00",
+      "product_name": "NADH Stabilized",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:58:40.835836+00:00",
+      "product_name": "Lavender Silexan",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:58:50.010946+00:00",
+      "product_name": "Bladderwrack Fucoxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:58:59.031455+00:00",
+      "product_name": "Molybdenum Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:59:09.414362+00:00",
+      "product_name": "Centella Asiatica Triterpenes",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:59:18.894237+00:00",
+      "product_name": "Schisandra Lignans",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-19T18:59:28.666993+00:00",
+      "product_name": "Urolithin A",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
