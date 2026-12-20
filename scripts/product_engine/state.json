@@ -4335,6 +4335,56 @@
       "ts": "2026-12-19T18:59:28.666993+00:00",
       "product_name": "Urolithin A",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:58:05.004658+00:00",
+      "product_name": "Eleutheroside E",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:58:14.469508+00:00",
+      "product_name": "Gynostemma Gypenosides",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:58:23.142548+00:00",
+      "product_name": "Pterostilbene",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:58:32.544186+00:00",
+      "product_name": "Molybdenum Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:58:43.098831+00:00",
+      "product_name": "D-Chiro Inositol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:58:52.315502+00:00",
+      "product_name": "Chaga Betulinic Acid",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:59:02.727276+00:00",
+      "product_name": "Bladderwrack Fucoxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:59:12.274925+00:00",
+      "product_name": "L-Histidine Pure",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:59:21.654876+00:00",
+      "product_name": "Luteolin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-20T18:59:32.302518+00:00",
+      "product_name": "Mastic Gum Chios",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
