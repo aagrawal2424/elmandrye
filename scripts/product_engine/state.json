@@ -4535,6 +4535,56 @@
       "ts": "2026-12-23T20:19:16.062921+00:00",
       "product_name": "Lithium Aspartate",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "ts": "2026-12-24T20:21:53.192173+00:00",
+      "product_name": "Pantethine Active B5",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:22:03.261675+00:00",
+      "product_name": "Bladderwrack Fucoxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:22:12.728512+00:00",
+      "product_name": "Black Seed Thymoquinone",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:22:22.597214+00:00",
+      "product_name": "Schisandra Lignans",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:22:31.759528+00:00",
+      "product_name": "Pterostilbene",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:22:41.260819+00:00",
+      "product_name": "D-Chiro Inositol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:22:49.501048+00:00",
+      "product_name": "Agmatine Sulfate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:22:59.267877+00:00",
+      "product_name": "Lithium Orotate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:23:09.281107+00:00",
+      "product_name": "Meso-Zeaxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-24T20:23:18.602674+00:00",
+      "product_name": "Cinnamon Hydroxychalcone",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
