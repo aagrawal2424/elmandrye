@@ -4685,6 +4685,56 @@
       "ts": "2026-12-26T19:14:02.537498+00:00",
       "product_name": "Passionflower Vitexin",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:17:37.885834+00:00",
+      "product_name": "Lipoic Acid R-Form",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:17:47.281881+00:00",
+      "product_name": "Bladderwrack Fucoxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:17:56.690375+00:00",
+      "product_name": "Honokiol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:18:06.674178+00:00",
+      "product_name": "L-Histidine Pure",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:18:17.048248+00:00",
+      "product_name": "D-Chiro Inositol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:18:27.099756+00:00",
+      "product_name": "L-Phenylalanine DLPA",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:18:37.376265+00:00",
+      "product_name": "Brown Seaweed Alginate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:18:45.693636+00:00",
+      "product_name": "Turkesterone",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:18:54.547184+00:00",
+      "product_name": "L-Proline Pure",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-27T19:19:04.271508+00:00",
+      "product_name": "Iodine Nascent",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
