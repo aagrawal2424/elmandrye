@@ -4735,6 +4735,56 @@
       "ts": "2026-12-27T19:19:04.271508+00:00",
       "product_name": "Iodine Nascent",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:39:32.281319+00:00",
+      "product_name": "Lithium Orotate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:39:42.351574+00:00",
+      "product_name": "Saffron Crocin Crocetin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:39:52.328239+00:00",
+      "product_name": "Lithium Aspartate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:40:01.444483+00:00",
+      "product_name": "Honokiol",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:40:10.357205+00:00",
+      "product_name": "Fadogia Agrestis",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:40:20.465207+00:00",
+      "product_name": "Mastic Gum Chios",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:40:31.698594+00:00",
+      "product_name": "Molybdenum Glycinate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:40:42.240079+00:00",
+      "product_name": "Tocotrienol Annatto",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:40:52.564621+00:00",
+      "product_name": "Centella Asiatica Triterpenes",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2026-12-29T21:41:02.438650+00:00",
+      "product_name": "Devil's Claw Harpagoside",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
