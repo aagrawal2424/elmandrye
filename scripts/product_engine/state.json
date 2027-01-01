@@ -4785,6 +4785,56 @@
       "ts": "2026-12-29T21:41:02.438650+00:00",
       "product_name": "Devil's Claw Harpagoside",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:30:56.566059+00:00",
+      "product_name": "Medicine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:31:06.210602+00:00",
+      "product_name": "Evaluate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:31:14.483721+00:00",
+      "product_name": "Modulate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:31:23.794223+00:00",
+      "product_name": "Candidate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:31:33.401722+00:00",
+      "product_name": "Scopolamine",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:31:42.187224+00:00",
+      "product_name": "Luteolin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:31:51.734672+00:00",
+      "product_name": "Ribose Adenosine ATP",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:32:01.337386+00:00",
+      "product_name": "Meso-Zeaxanthin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:32:10.767379+00:00",
+      "product_name": "Lipoic Acid R-Form",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-01T21:32:21.296941+00:00",
+      "product_name": "D-Chiro Inositol",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
