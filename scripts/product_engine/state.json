@@ -4835,6 +4835,56 @@
       "ts": "2027-01-01T21:32:21.296941+00:00",
       "product_name": "D-Chiro Inositol",
       "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:45:58.076559+00:00",
+      "product_name": "Pantethine Active B5",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:46:07.985498+00:00",
+      "product_name": "Mastic Gum Chios",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:46:18.795929+00:00",
+      "product_name": "Saffron Crocin Crocetin",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:46:29.084347+00:00",
+      "product_name": "Bergamot Polyphenols",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:46:37.753104+00:00",
+      "product_name": "Lithium Orotate",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:46:45.749853+00:00",
+      "product_name": "Citicoline CDP-Choline",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:46:55.158202+00:00",
+      "product_name": "Plantain Leaf",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:47:03.787240+00:00",
+      "product_name": "Glutathione Liposomal",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:47:14.511295+00:00",
+      "product_name": "GABA PharmaGABA",
+      "error": "HTTP Error 400: Bad Request"
+    },
+    {
+      "ts": "2027-01-02T19:47:24.190110+00:00",
+      "product_name": "Diosmin Citrus",
+      "error": "HTTP Error 400: Bad Request"
     }
   ]
 }
